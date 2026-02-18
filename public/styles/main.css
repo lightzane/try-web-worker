@@ -1,0 +1,18 @@
+@import './base.css';
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+body,
+button,
+input {
+  font-family: var(--font-sans);
+  font-feature-settings: var(--default-font-feature-settings);
+}

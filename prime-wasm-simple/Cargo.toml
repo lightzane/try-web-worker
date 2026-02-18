@@ -1,0 +1,10 @@
+[package]
+name = "prime-wasm-simple"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]  # This is required for WebAssembly!
+
+[dependencies]
+wasm-bindgen = "0.2.108" # This is the "bridge" between Rust and JS

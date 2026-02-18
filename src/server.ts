@@ -4,6 +4,7 @@ import { createServer as createViteServer } from 'vite'
 
 import { API_ENDPOINTS } from '@/api'
 import { VITE_INDEX_HTML } from '@/vite-index-html'
+import { mainThread } from '@/examples/main_thread'
 
 async function start() {
   const PORT = process.env.PORT || 3000
@@ -32,6 +33,9 @@ async function start() {
 
   app.listen(PORT, () => {
     console.log(`🚀 Server is running at http://localhost:${PORT}`)
+    console.log('🧪 \x1b[33mRunning quick examples...\x1b[0m')
+
+    mainThread()
   })
 }
 

@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.server.json",
+  "compilerOptions": {
+    "moduleResolution": "bundler", // Vite prefers "bundler" resolution
+    "lib": ["esnext", "dom", "webworker"],
+    "noEmit": true, // Vite handles the build, not tsc
+    "allowJs": true // Usually the wasm bindings are JavaScript
+  },
+  "include": ["public/**/*.ts", "env.d.ts"]
+}

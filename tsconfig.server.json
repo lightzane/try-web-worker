@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "esnext", // Use the latest JavaScript features
+    "module": "esnext", // Use ES modules for better tree-shaking and modern syntax
+    "moduleResolution": "node", // Resolve modules like Node.js does
+    "lib": ["esnext"], // Node doesn't have a DOM
+    "esModuleInterop": true,
+    "noEmitOnError": true,
+    "removeComments": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true, // Workers with .ts imports
+    "emitDeclarationOnly": true, // Required by allowImportingTsExtensions
+    "declaration": true, // Required by emitDeclarationOnly
+
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "~/*": ["public/*"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}
